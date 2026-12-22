@@ -1,6 +1,10 @@
-<img width="736" height="263" alt="download" src="https://github.com/user-attachments/assets/95a34fac-5423-4aee-9ac1-fc98a3bd835c" />
+<img width="836" height="414" alt="image" src="https://github.com/user-attachments/assets/8698f13f-47ce-4877-808c-b086b791a069" />
 
-![*I'M THE IMMORTAL SUGIMOTO!*](https://komarev.com/ghpvc/?username=sugimototheimmortal)
+
+
+
+![*I want to devote my life to you.*](https://komarev.com/ghpvc/?username=ewkaron) ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ 
+			
  
  
 <!--
